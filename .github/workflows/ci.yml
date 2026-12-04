@@ -25,7 +25,7 @@ jobs:
 
       - name: Check CSS File
         run: |
-          test -f style.css
+          test -f style.css1
 
       - name: Check README File
         run: |
